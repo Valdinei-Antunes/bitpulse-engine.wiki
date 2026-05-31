@@ -16,6 +16,9 @@ Resultado esperado | Simulação Funcionando | Porta lógica com erro | Entrada 
 </body>
 </html>
 
+<img width="914" height="312" alt="image" src="https://github.com/user-attachments/assets/062ef04c-a4eb-4b23-8c57-632b026aa3c3" />
+
+
 
 # Casos de Teste Derivados da Tabela de Decisão
 
