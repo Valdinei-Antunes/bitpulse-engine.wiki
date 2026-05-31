@@ -74,3 +74,10 @@ status: Aprovado
     "codigoErro": "ENTRADA_B_INVALIDA",
     "timestamp": "2026-05-31T16:02:47.630Z"
 }
+
+
+# Resultados
+
+Total de testes: 4
+Aprovados: 4
+Reprovados: 0
