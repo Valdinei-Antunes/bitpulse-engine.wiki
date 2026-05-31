@@ -10,9 +10,9 @@ Base URL: http://localhost:3000/
 Data de execução: 31/05/2026
 
 
-# Casos de Teste e Evidências
+## Casos de Teste e Evidências
 
-CT01 - Porta válida e entradas válidas
+## CT01 - Porta válida e entradas válidas
 
 Resultado esperado: 200 OK — Sucesso
 Resultado obtido: 200 OK — Sucesso
@@ -32,10 +32,10 @@ Evidência (Response Body - Postman)
 }
 
 
-CT02 - Porta invalida
+## CT02 - Porta invalida
 
 Resultado esperado: 400 BAD REQUEST — Erro
-Resultado obtido: 400 BAD REQUEST - ERRO
+Resultado obtido: 400 BAD REQUEST - Erro
 Status: Aprovado
 
 {
@@ -46,7 +46,7 @@ Status: Aprovado
 }
 
 
-CT03 - Entrada A invalida
+## CT03 - Entrada A invalida
 
 Resultado esperado: 400 BAD REQUEST - Erro
 Resultado obtido: 400 BAD REQUEST - Erro
@@ -61,7 +61,7 @@ status: Aprovado
 }
 
 
-CT04 - Entrada B invalida
+## CT04 - Entrada B invalida
 
 
 Resultado esperado: 400 BAD REQUEST - Erro
