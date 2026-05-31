@@ -45,7 +45,7 @@ Resultado esperado: Conversão válida
 CT3 — Valor ausente
 
 {
-"valor": 
+"valor": null
 }
 
 Resultado esperado: conversão invalida, precisa de um valor
