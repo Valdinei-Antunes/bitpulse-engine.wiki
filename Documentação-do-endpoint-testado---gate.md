@@ -1,27 +1,24 @@
-Endpoint: POST /gate
+# Endpoint: POST /gate
 
 Descrição: Endpoint responsável por simular o comportamento de uma porta lógica. O usuário informa a porta desejada e os valores das entradas, e o sistema retorna a saída correspondente.
 
+Headers: Content-Type: application/json
 
-Exemplo de requisição:
+# Body
 
-json{
-  "gate": "AND",
-  "a": 1,
-  "b": 1
+{ 
+"gate": "String", 
+"a": INT, 
+"b": INT
 }
 
-Parâmetros:
 
-Gate: AND,NOT,OR ou XOR
-Entrada A: 0 ou 1
-Entrada B: 0 ou 1
 
-Respostas:
+# Respostas:
 
-200 — Saída calculada com sucesso
+200 OK — Sucesso
 
-json{
+{
   "status": "sucesso",
   "gate": "AND",
   "entradas": { "a": 1, "b": 1 },
@@ -29,16 +26,18 @@ json{
   "timestamp": "2026-05-31T03:20:36.564Z"
 }
 
-400 — Porta lógica inválida
 
-json{
+400 BAD REQUEST — Porta lógica inválida
+
+{
   "status": "erro",
   "mensagem": "Porta lógica inválida",
   "codigoErro": "GATE_INVALIDA",
   "timestamp": "2026-05-31T03:20:36.564Z"
 }
 
-400 — Entrada A inválida
+
+400 BAD REQUEST — Entrada A inválida
 
 json{
   "status": "erro",
@@ -47,9 +46,10 @@ json{
   "timestamp": "2026-05-31T03:20:36.564Z"
 }
 
-400 — Entrada B inválida
 
-json{
+400 BAD REQUEST — Entrada B inválida
+
+{
   "status": "erro",
   "mensagem": "Entrada B inválida. Use 0 ou 1.",
   "codigoErro": "ENTRADA_B_INVALIDA",
