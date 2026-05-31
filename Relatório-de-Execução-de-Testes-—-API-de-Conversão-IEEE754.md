@@ -87,6 +87,6 @@ Evidência (Response Body - Postman):
 
 ## Resultados
 
-Total de testes: 5
-Aprovados: 5
+Total de testes: 4
+Aprovados: 4
 Reprovados: 0
