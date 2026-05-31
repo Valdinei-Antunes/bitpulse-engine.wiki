@@ -83,3 +83,10 @@ Evidência (Response Body - Postman):
     "codigoErro": "VALOR_INVALIDO",
     "timestamp": "2026-05-31T18:15:16.582Z"
 }
+
+
+## Resultados
+
+Total de testes: 5
+Aprovados: 5
+Reprovados: 0
