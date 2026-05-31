@@ -1,67 +1,107 @@
-Documentação da API - Porta Lógica Digital
+# Implementação no Postman
 
-Endpoint: POST /gate
-
-Descrição: Simula o comportamento uma porta lógica digital
+Post http://localhost:3000/gate
 
 
-# Requisição
+# Configuração padrão da requisição
 
 Headers:
 
-Content-Type: application/json
+Key: Content-type
+Value: application/json
+
+Autenticação: Não aplicavel
 
 
-# Body
+## Caso de teste 01 - Sucesso
+
+Body (request):
 
 { 
 "gate": "AND", 
 "a": 1, 
-"b": 0 
+"b": 0
+}
+
+Testes (Postman - Tests):
+
+pm.test("Status code deve ser 200", function () {
+    pm.response.to.have.status(200);
+});
+
+pm.test("Saída deve ser 0", function () {
+    var json = pm.response.json();
+    pm.expect(json.saida).to.eql(0);
+});
+
+pm.test("Status deve ser sucesso", function () {
+    var json = pm.response.json();
+    pm.expect(json.status).to.eql("sucesso");
+});
+
+
+## Caso de teste 02 - Erro
+
+
+Body (request):
+
+{ 
+"gate": "E", 
+"a": 1, 
+"b": 0
 }
 
 
-# Respostas
+Testes (Postman - tests):
 
-200 OK - SUCESSO
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
 
-{
-    "status": "sucesso",
-    "gate": "AND",
-    "entradas": {
-        "a": 1,
-        "b": 0
-    },
-    "saida": 0,
-    "timestamp": "2026-05-31T15:34:32.238Z"
+pm.test("Mensagem de porta inválida", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Porta lógica inválida");
+});
+
+
+## Caso de teste 03 - Erro
+
+Body (Request):
+
+{ 
+"gate": "AND", 
+"a": 2, 
+"b": 0
+}
+
+Testes (Postman - tests):
+
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem de entrada A inválida", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Entrada A inválida. Use 0 ou 1.");
+});
+
+
+## Caso de teste 04 - Erro
+
+{ 
+"gate": "AND", 
+"a": 1, 
+"b": 2
 }
 
 
-400 BAD REQUEST - Porta invalida
+Testes (Postman - tests):
 
-{
-    "status": "erro",
-    "mensagem": "Porta lógica inválida",
-    "codigoErro": "GATE_INVALIDA",
-    "timestamp": "2026-05-31T15:47:14.775Z"
-}
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
 
-
-400 BAD REQUEST - Entrada A invalida
-
-{
-    "status": "erro",
-    "mensagem": "Entrada A inválida. Use 0 ou 1.",
-    "codigoErro": "ENTRADA_A_INVALIDA",
-    "timestamp": "2026-05-31T15:48:13.486Z"
-}
-
-
-400 BAD REQUEST - Entrada B invalida
-
-{
-    "status": "erro",
-    "mensagem": "Entrada B inválida. Use 0 ou 1.",
-    "codigoErro": "ENTRADA_B_INVALIDA",
-    "timestamp": "2026-05-31T15:49:19.146Z"
-}
+pm.test("Mensagem de entrada B inválida", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Entrada B inválida. Use 0 ou 1.");
+});
