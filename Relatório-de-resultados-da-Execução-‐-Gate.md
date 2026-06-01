@@ -17,10 +17,10 @@
 
 | Caso de Teste | Resultado Esperado | Resultado Obtido | Status |
 |---------------|-------------------|-----------------|--------|
-| CT01 — Porta lógica válida | Porta funcionando | Porta funcionando | Aprovado |
-| CT02 — Porta lógica inválida | Porta com erro | Porta com erro | Aprovado |
-| CT03 — Entrada A inválida | Entrada A inválida | Entrada A inválida | Aprovado |
-| CT04 — Entrada B inválida | Entrada B inválida | Entrada B inválida | Aprovado |
+| CT01 — Porta AND com entradas 1 e 1 | "saida": 1 | "saida": 1 | Aprovado |
+| CT02 — Porta OR com entradas 0 e 0 | "saida": 0 | "saida": 0 | Aprovado |
+| CT03 — Porta NOT com entrada 1 | "saida": 0 | "saida": 0 | Aprovado |
+| CT04 — Porta XOR com entradas 1 e 1 | "saida": 0 | "saida": 0 | Aprovado |
 
 ---
 
@@ -28,9 +28,9 @@
 
 | Arquivo | Descrição | Link |
 |---------|-----------|------|
-| report.html | Resumo executivo | https://github.com/Valdinei-Antunes/bitpulse-engine/blob/master/report.html |
-| log.html | Log detalhado | https://github.com/Valdinei-Antunes/bitpulse-engine/blob/master/log.html |
-| output.xml | Resultado bruto | https://github.com/Valdinei-Antunes/bitpulse-engine/blob/master/output.xml |
+| report.html | Resumo executivo | [Abrir report.html](https://github.com/Valdinei-Antunes/bitpulse-engine/blob/master/report.html) |
+| log.html | Log detalhado | [Abrir log.html](https://github.com/Valdinei-Antunes/bitpulse-engine/blob/master/log.html) |
+| output.xml | Resultado bruto | [Abrir output.xml](https://github.com/Valdinei-Antunes/bitpulse-engine/blob/master/output.xml) |
 
 ---
 
@@ -45,6 +45,4 @@ robot testes/gate.robot
 | Total de testes | Aprovados | Reprovados |
 |-----------------|-----------|------------|
 | 4 | 4 | 0 |
-
----
 
