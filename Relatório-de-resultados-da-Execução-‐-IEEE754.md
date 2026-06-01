@@ -27,9 +27,9 @@
 
 | Arquivo | Descrição | Link |
 |---------|-----------|------|
-| report.html | Resumo executivo | [Abrir report.html](https://github.com/Valdinei-Antunes/bitpulse-engine/blob/master/testes/resultados/ieee754/report.html) |
-| log.html | Log detalhado | [Abrir log.html](https://github.com/Valdinei-Antunes/bitpulse-engine/blob/master/testes/resultados/ieee754/log.html) |
-| output.xml | Resultado bruto | [Abrir output.xml](https://github.com/Valdinei-Antunes/bitpulse-engine/blob/master/testes/resultados/ieee754/output.xml) |
+| report.html | Resumo executivo | https://github.com/Valdinei-Antunes/bitpulse-engine/blob/master/testes/resultados/ieee754/report.html |
+| log.html | Log detalhado | https://github.com/Valdinei-Antunes/bitpulse-engine/blob/master/testes/resultados/ieee754/log.html |
+| output.xml | Resultado bruto | https://github.com/Valdinei-Antunes/bitpulse-engine/blob/master/testes/resultados/ieee754/output.xml |
 
 ---
 
