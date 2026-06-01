@@ -8,7 +8,7 @@
 | Biblioteca | SeleniumLibrary |
 | Navegador | Google Chrome |
 | Ambiente | Localhost |
-| URL | http://localhost:3000 |
+| URL | http://localhost:3000/gate |
 | Data de execução | 31/05/2026 |
 
 ---
@@ -36,7 +36,7 @@
 
 ## Comando de execução utilizado
 
-robot testes/gate.robot
+robot --outputdir testes/resultados/gate testes/gate.robot
 
 ---
 
