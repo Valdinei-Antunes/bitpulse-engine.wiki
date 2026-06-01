@@ -1,4 +1,4 @@
-# Relatório de Execução — Teste de Interface 2 - Conversor IEEE 754
+# Relatório de Execução — Conversão IEEE754
 
 ## Ambiente de Testes
 
