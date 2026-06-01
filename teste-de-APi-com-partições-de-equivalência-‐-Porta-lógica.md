@@ -25,7 +25,7 @@ Casos de Teste
 CT1 - Porta válida com saída 1
 
 {
-gate: AND
+gate: "AND"
 entrada: "a": 1, "b": 1
 saída: 1
 }
@@ -33,7 +33,7 @@ saída: 1
 CT2 - Porta válida com saída 0
 
 {
-gate: AND
+gate: "AND"
 entrada: "a": 1, "b": 0
 saída: 0
 }
@@ -41,7 +41,7 @@ saída: 0
 CT3 - Porta inválida
 
 {
-gate: NAND
+gate: "NAND"
 entrada: "a": 1, "b": 1
 resultado esperado: 400 - Porta lógica inválida
 }
@@ -49,7 +49,7 @@ resultado esperado: 400 - Porta lógica inválida
 CT4 - Entrada A inválida
 
 {
-gate: AND
+gate: "AND"
 entrada: "a": 5, "b": 1
 resultado esperado: 400 - Entrada A inválida. Use 0 ou 1.
 }
@@ -57,7 +57,7 @@ resultado esperado: 400 - Entrada A inválida. Use 0 ou 1.
 CT5 - Entrada B inválida
 
 {
-gate: AND
+gate: "AND"
 entrada: "a": 1, "b": 5
 resultado esperado: 400 - Entrada B inválida. Use 0 ou 1.
 }
