@@ -32,7 +32,7 @@ Evidência (Response Body - Postman):
 }
 
 
-CT02 - Conversão com número decimal positivo válido
+CT02 - Conversão com número decimal negativo válido
 Resultado esperado: 200 OK — Sucesso
 Resultado obtido: 200 OK — Sucesso
 Status: Aprovado
