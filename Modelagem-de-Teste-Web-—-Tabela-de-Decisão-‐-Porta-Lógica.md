@@ -1,38 +1,43 @@
-# Interface
+# Modelagem de Teste de Interface — Tabela de Decisão
+
+**Tela:** Simulador de Porta Lógica
+**URL:** http://localhost:3000
+
+---
 
 ## Tabela de Decisão
 
 | Condição / Regra | CT01 | CT02 | CT03 | CT04 |
 |------------------|------|------|------|------|
-| R1 — Porta válida | S | N | S | S |
-| R2 — Entrada A válida | S | S | N | S |
-| R3 — Entrada B válida | S | S | S | N |
-| Resultado esperado | Simulação Funcionando | Porta lógica com erro | Entrada A inválida | Entrada B inválida |
+| R1 — Porta AND | S | N | N | N |
+| R2 — Porta OR | N | S | N | N |
+| R3 — Porta NOT | N | N | S | N |
+| R4 — Porta XOR | N | N | N | S |
+| Resultado esperado | Saída AND calculada | Saída OR calculada | Saída NOT calculada | Saída XOR calculada |
 
 ---
 
 # Casos de Teste Derivados da Tabela de Decisão
 
-## CT01 — Validação da Regra R1
+## CT01 — Porta AND
 Porta Lógica: AND
 Entrada A: 1
-Entrada B: 0
-Resultado esperado: Porta lógica funcionando.
+Entrada B: 1
+Resultado esperado: "saida": 1
 
-## CT02 — Validação da Regra R1
-Porta Lógica: NAND
+## CT02 — Porta OR
+Porta Lógica: OR
+Entrada A: 0
+Entrada B: 0
+Resultado esperado: "saida": 0
+
+## CT03 — Porta NOT
+Porta Lógica: NOT
 Entrada A: 1
-Entrada B: 0
-Resultado esperado: Erro na porta lógica.
+Resultado esperado: "saida": 0
 
-## CT03 — Validação da Regra R2
-Porta Lógica: AND
-Entrada A: 2
-Entrada B: 0
-Resultado esperado: Entrada A inválida.
-
-## CT04 — Validação da Regra R3
-Porta Lógica: AND
+## CT04 — Porta XOR
+Porta Lógica: XOR
 Entrada A: 1
-Entrada B: 2
-Resultado esperado: Entrada B inválida.
+Entrada B: 1
+Resultado esperado: "saida": 0
