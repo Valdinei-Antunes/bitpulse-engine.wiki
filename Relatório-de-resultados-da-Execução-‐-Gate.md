@@ -28,9 +28,9 @@
 
 | Arquivo | Descrição | Link |
 |---------|-----------|------|
-| report.html | Resumo executivo | [Abrir report.html] [text](url) |
-| log.html | Log detalhado | [text](url) |
-| output.xml | Resultado bruto | [Abrir output.xml] [text](url)|
+| report.html | Resumo executivo | https://github.com/Valdinei-Antunes/bitpulse-engine/blob/master/report.html |
+| log.html | Log detalhado | https://github.com/Valdinei-Antunes/bitpulse-engine/blob/master/log.html |
+| output.xml | Resultado bruto | https://github.com/Valdinei-Antunes/bitpulse-engine/blob/master/output.xml |
 
 ---
 
